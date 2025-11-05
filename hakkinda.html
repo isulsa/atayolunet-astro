@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hakkında | Gezgin Kadir Tosun</title>
+  <meta name="description" content="Atayolu ve Kadir Tosun hakkında." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Gezgin Kadir Tosun</a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="/">Geziler</a>
+      <a href="/turlar.html">Turlar</a>
+      <a class="active" href="/hakkinda.html">Hakkında</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Hakkında</h1>
+    <p>Bu alan, Kadir Tosun’un gezi yaklaşımını, yazılarını ve kitaplarını tanıtır. İstediğin metni buraya ekleyebilirsin.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="yil"></span> Gezgin Kadir Tosun · Atayolu</p>
+  </footer>
+  <script>document.getElementById('yil').textContent = new Date().getFullYear();</script>
+</body>
+</html>

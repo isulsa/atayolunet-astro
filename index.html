@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gezgin Kadir Tosun | Atayolu</title>
+  <meta name="description" content="Kadir Tosun’un gezi notları, turları ve kitaplarına dair paylaşımlar." />
+  <meta property="og:site_name" content="Atayolu" />
+  <meta property="og:locale" content="tr_TR" />
+  <link rel="preload" as="image" href="img/eagle-wolf-hero.jpg">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Gezgin Kadir Tosun</a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="/">Geziler</a>
+      <a href="/turlar.html">Turlar</a>
+      <a href="/hakkinda.html">Hakkında</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" role="banner" aria-label="Türk kültürü kahraman görseli">
+    <div class="hero__overlay">
+      <h1>Türk Kültürünün İzinde</h1>
+      <p>Kartalın görkemi, kurtun özgürlüğü: Kadir Tosun’un rotaları, turları ve notları.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="/turlar.html">Turları Gör</a>
+        <a class="btn btn--ghost" href="/hakkinda.html">Hakkında</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2>Son Geziler</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="img/card-1.jpg" alt="Gezi fotoğrafı">
+        <div class="card__body">
+          <h3>Orta Asya Rotası</h3>
+          <p>Kısa tanıtım metni…</p>
+          <a class="card__link" href="#">Devamını oku</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/card-2.jpg" alt="Gezi fotoğrafı">
+        <div class="card__body">
+          <h3>Anadolu’da İzler</h3>
+          <p>Kısa tanıtım metni…</p>
+          <a class="card__link" href="#">Devamını oku</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/card-3.jpg" alt="Gezi fotoğrafı">
+        <div class="card__body">
+          <h3>Bozkırda Yolculuk</h3>
+          <p>Kısa tanıtım metni…</p>
+          <a class="card__link" href="#">Devamını oku</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="yil"></span> Gezgin Kadir Tosun · Atayolu</p>
+  </footer>
+
+  <script>
+    document.getElementById('yil').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
